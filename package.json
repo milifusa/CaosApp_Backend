@@ -1,0 +1,28 @@
+{
+  "name": "caosapp-backend",
+  "version": "1.0.0",
+  "description": "API backend con Express, Firebase Admin, FCM y OpenAI para CaosApp.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "lint": "echo \"Agrega tu linter preferido (eslint/prettier)\""
+  },
+  "keywords": [
+    "express",
+    "firebase",
+    "fcm",
+    "openai",
+    "vercel"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "firebase-admin": "^12.0.0",
+    "openai": "^4.57.0"
+  }
+}
+
